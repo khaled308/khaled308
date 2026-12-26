@@ -2,7 +2,7 @@
 
 **Backend engineer: Node.js, TypeScript, MySQL. DevOps on the side: Docker, Kubernetes, Terraform, AWS.**
 
-Civil engineering graduate, now building backend services and the pipelines that ship them. Based in Egypt, open to remote work.
+Backend and DevOps engineer. Based in Egypt, open to remote work.
 
 ---
 
@@ -35,6 +35,10 @@ Only the things I have built something with.
 
 - AWS Certified Solutions Architect – Associate
 - KCNA: Kubernetes and Cloud Native Associate
+
+## Education
+
+Engineering Degree — Mansoura University, 2024
 
 ## Contact
 
