@@ -20,7 +20,6 @@ live site where there is one.
 | **[Three-Tier Stack](https://github.com/khaled308/three-tier-devops-project)** | One system, built twice: Compose and Kubernetes. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/three-tier-devops-project) |
 | **[AWS Three-Tier IaC](https://github.com/khaled308/3-tier-architecture-aws-terraform)** | A cloud network described as reusable modules. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/3-tier-architecture-aws-terraform) |
 | **[Terraform + Ansible Pipeline](https://github.com/khaled308/terraform-ansible-cicd)** | From infrastructure apply to a running container. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/terraform-ansible-cicd) |
-| **[EventFlow](https://github.com/khaled308/EventFlow)** | The frame for an event-driven service. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/EventFlow) |
 
 ## Skills
 
