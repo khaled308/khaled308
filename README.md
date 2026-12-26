@@ -1,75 +1,51 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=khaled308.khaled308" />
+# Khaled Yassin
 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Khaled+Yassin;" />
-</h1>
+**Backend engineer: Node.js, TypeScript, MySQL. DevOps on the side: Docker, Kubernetes, Terraform, AWS.**
 
-<h3 align="center">A passionate software developer from Egypt 🇪🇬</h3>
+Civil engineering graduate, now building backend services and the pipelines that ship them. Based in Egypt, open to remote work.
 
-<br/>
+---
 
-<div align="center">
- 
- 🌱 I’m currently learning **devops**
+## Featured project: ecommerce-api-node
 
-💬 Ask me about **Node.js, React, Mysql, MongoDB, Php, Laravel... or anything [here](https://github.com/khaled308/khaled308/issues)**
+A store API in Node.js, TypeScript, Express and Sequelize on MySQL, deployed on Vercel against a hosted database.
 
-</div>
+- **Live API:** https://ecommerce-api-node-five.vercel.app
+- **API docs (Swagger):** https://ecommerce-api-node-five.vercel.app/api-docs/
+- **Source:** https://github.com/khaled308/ecommerce-api-node
 
-<div align="center"> 
-  <a href="mailto:khaledgaballa4@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/khaled-yassin-0503b61b3/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-<!--   <a href="https://khaled308.github.io/portfolio" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> 
-  </a> -->
-    <a href="https://www.frontendmentor.io/profile/khaled308" target="_blank">
-    <img src="https://img.shields.io/badge/Frontend%20Mentor-333333?style=for-the-badge&logo=frontendmentor&logoColor=green" target="_blank" />
-  </a>
-  <a href="https://leetcode.com/khaled30/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-333333?style=for-the-badge&logo=leetcode&logoColor=yellow" target="_blank" />
-  </a>
-</div>
+What is actually in it:
 
- <hr/>
- 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=react,bootstrap,mui,html,css,vscode,github,figma,tailwind,git,nextjs" />
-    <img src="https://skillicons.dev/icons?i=nodejs,python,javascript,typescript,express,mongodb,mysql,php,laravel" />
-    <img src="https://skillicons.dev/icons?i=github,linux,nginx,aws,docker,kubernetes,ansible,terraform" /><br>
-</div>
+- An integration test suite (Supertest + Vitest) that runs against a real MySQL database on every push, and a GitHub Actions pipeline that deploys only when the suite passes.
+- Orders that compute their total on the server (a total sent by the client is ignored), decrement stock inside a transaction with the product row locked, and move through an explicit status machine instead of free-text updates.
+- Product image uploads to Cloudinary with file type and size limits enforced by the app before anything leaves it.
+- An admin API behind JWT authentication and role checks.
+- Mail as a swappable module (Resend or plain SMTP) with order-confirmation and password-reset templates.
 
-<br/>
-<hr/>
+## Other work
 
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/khaled308/khaled308/output/github-contribution-grid-snake.svg" />
-  
-  <br/><br/><br/>
-</div>
+| Project | What it is |
+| --- | --- |
+| [three-tier-devops-project](https://github.com/khaled308/three-tier-devops-project) | Nginx gateway, Node.js API and PostgreSQL, packaged with Docker Compose and deployed with Kubernetes manifests, Helm and Terraform |
+| [chat-app](https://github.com/khaled308/chat-app) | Real-time chat built on Next.js, WebSockets and Redis pub/sub |
+| [go-shell](https://github.com/khaled308/go-shell) · [http-server-go](https://github.com/khaled308/http-server-go) · [go-ws](https://github.com/khaled308/go-ws) | A shell, an HTTP server and a WebSocket server written in Go while learning the language properly |
+| [job-navigator](https://github.com/khaled308/job-navigator) | Job board built in native PHP |
 
-<hr/>
+## Skills
 
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align="center">
-<a href="https://github.com/khaled308">
-  <img height="190em" src="https://github-readme-stats.vercel.app/api?username=khaled308&show_icons=true&theme=react&hide_border=true"/>
-  <img height="190em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khaled308&layout=compact&langs_count=8&theme=react&hide_border=true"/>
-</a>
-  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=khaled308&show_icons=true&locale=en&layout=demo&theme=react&hide_border=true" />
+Only the things I have built something with.
 
-</div>
+- **Languages:** TypeScript, JavaScript, Go, SQL, PHP
+- **Backend:** Node.js, Express, Sequelize, REST APIs, JWT authentication, MySQL, MongoDB, Redis
+- **DevOps:** Docker, Kubernetes, Helm, Terraform, Ansible, Nginx, GitHub Actions, AWS
+- **Frontend, working knowledge:** React, Next.js
 
-<br/><br/>
+## Certifications
 
-<hr/>
+- AWS Certified Solutions Architect – Associate
+- KCNA: Kubernetes and Cloud Native Associate
 
-<br/>
+## Contact
+
+- Email: khaledgaballa4@gmail.com
+- LinkedIn: https://www.linkedin.com/in/khaled-yassin-0503b61b3/
