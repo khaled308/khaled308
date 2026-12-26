@@ -6,29 +6,21 @@ Civil engineering graduate, now building backend services and the pipelines that
 
 ---
 
-## Featured project: ecommerce-api-node
+## Projects
 
-A store API in Node.js, TypeScript, Express and Sequelize on MySQL, deployed on Vercel against a hosted database.
+The same list as my portfolio, in the same order. Each one links to its repository, and to the
+live site where there is one.
 
-- **Live API:** https://ecommerce-api-node-five.vercel.app
-- **API docs (Swagger):** https://ecommerce-api-node-five.vercel.app/api-docs/
-- **Source:** https://github.com/khaled308/ecommerce-api-node
-
-What is actually in it:
-
-- An integration test suite (Supertest + Vitest) that runs against a real MySQL database on every push, and a GitHub Actions pipeline that deploys only when the suite passes.
-- Orders that compute their total on the server (a total sent by the client is ignored), decrement stock inside a transaction with the product row locked, and move through an explicit status machine instead of free-text updates.
-- Product image uploads to Cloudinary with file type and size limits enforced by the app before anything leaves it.
-- An admin API behind JWT authentication and role checks.
-- Mail as a swappable module (Resend or plain SMTP) with order-confirmation and password-reset templates.
-
-## Other work
-
-| Project | What it is |
-| --- | --- |
-| [three-tier-devops-project](https://github.com/khaled308/three-tier-devops-project) | Nginx gateway, Node.js API and PostgreSQL, packaged with Docker Compose and deployed with Kubernetes manifests, Helm and Terraform |
-| [chat-app](https://github.com/khaled308/chat-app) | Real-time chat built on Next.js, WebSockets and Redis pub/sub |
-| [go-shell](https://github.com/khaled308/go-shell) · [http-server-go](https://github.com/khaled308/http-server-go) · [go-ws](https://github.com/khaled308/go-ws) | A shell, an HTTP server and a WebSocket server written in Go while learning the language properly |
+| Project | What it is | Links |
+| --- | --- | --- |
+| **[Viewly](https://github.com/khaled308/viewly)** | A video platform split into four services. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/viewly) |
+| **[E-commerce REST API](https://github.com/khaled308/ecommerce-api-node)** | A contract-first API in TypeScript. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/ecommerce-api-node) · [Live](https://ecommerce-api-node-five.vercel.app) |
+| **[Real-Time Chat](https://github.com/khaled308/chat-app)** | Messaging across more than one server. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/chat-app) |
+| **[Blogify](https://github.com/khaled308/blogify)** | A publishing platform, modelled properly. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/blogify) |
+| **[Three-Tier Stack](https://github.com/khaled308/three-tier-devops-project)** | One system, built twice: Compose and Kubernetes. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/three-tier-devops-project) |
+| **[AWS Three-Tier IaC](https://github.com/khaled308/3-tier-architecture-aws-terraform)** | A cloud network described as reusable modules. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/3-tier-architecture-aws-terraform) |
+| **[Terraform + Ansible Pipeline](https://github.com/khaled308/terraform-ansible-cicd)** | From infrastructure apply to a running container. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/terraform-ansible-cicd) |
+| **[EventFlow](https://github.com/khaled308/EventFlow)** | The frame for an event-driven service. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/EventFlow) |
 
 ## Skills
 
