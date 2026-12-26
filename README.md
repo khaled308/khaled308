@@ -49,3 +49,4 @@ Only the things I have built something with.
 
 - Email: khaledgaballa4@gmail.com
 - LinkedIn: https://www.linkedin.com/in/khaled-yassin-0503b61b3/
+- Portfolio: https://khaled-yassin-portfolio-new.vercel.app/
