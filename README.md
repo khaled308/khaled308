@@ -13,14 +13,14 @@ live site where there is one.
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **[Viewly](https://github.com/khaled308/viewly)** | A video platform split into four services. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/viewly) |
 | **[E-commerce REST API](https://github.com/khaled308/ecommerce-api-node)** | A contract-first API in TypeScript. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/ecommerce-api-node) · [Live](https://ecommerce-api-node-five.vercel.app) |
+| **[LLM Chat](https://github.com/khaled308/chatbot)** | A chat app where the model's reply streams in as it is written. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/chatbot) · [Live](https://chatbot-web-murex.vercel.app) |
+| **[Viewly](https://github.com/khaled308/viewly)** | A video platform split into four services. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/viewly) |
 | **[Real-Time Chat](https://github.com/khaled308/chat-app)** | Messaging across more than one server. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/chat-app) |
 | **[Blogify](https://github.com/khaled308/blogify)** | A publishing platform, modelled properly. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/blogify) |
 | **[Three-Tier Stack](https://github.com/khaled308/three-tier-devops-project)** | One system, built twice: Compose and Kubernetes. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/three-tier-devops-project) |
 | **[AWS Three-Tier IaC](https://github.com/khaled308/3-tier-architecture-aws-terraform)** | A cloud network described as reusable modules. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/3-tier-architecture-aws-terraform) |
 | **[Terraform + Ansible Pipeline](https://github.com/khaled308/terraform-ansible-cicd)** | From infrastructure apply to a running container. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/terraform-ansible-cicd) |
-| **[LLM Chat](https://github.com/khaled308/chatbot)** | A chat app where the model's reply streams in as it is written. | [<sub><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub"></sub>](https://github.com/khaled308/chatbot) · [Live](https://chatbot-web-murex.vercel.app) |
 
 ## Skills
 
